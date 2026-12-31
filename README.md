@@ -1,13 +1,15 @@
 # 既白 Alba · Windows 下载
 
-**最新版本 v1.3.1**　适用于 Windows 64 位
+**最新版本 v1.4.0**　适用于 Windows 64 位
 
-[下载安装包](https://github.com/Draina233/Alba-Releases/releases/download/v1.3.1/Alba-1.3.1-x64-setup.exe)　·　[下载免安装包](https://github.com/Draina233/Alba-Releases/releases/download/v1.3.1/Alba-1.3.1-portable.zip)　·　[查看最新版本](https://github.com/Draina233/Alba-Releases/releases/latest)
+[下载 ZIP 免安装包](https://github.com/Draina233/Alba-Releases/releases/download/v1.4.0/Alba-1.4.0-portable.zip)　·　[版本说明](https://github.com/Draina233/Alba-Releases/releases/tag/v1.4.0)　·　[历史版本](https://github.com/Draina233/Alba-Releases/releases)
 
-修复 Excel 调整行顺序、插入或删除项目后可能把修改记到其他项目的问题。建议使用旧版的用户先升级，再同步 Excel。
+本版支持按合同和系统查看各年度项目，批量建项，补记进展和问题计划。导出表格时可筛选项目、选择列，导回时逐项确认修改。
 
-- 核对项目编号、报告编号及项目名称，序号和行号只供查看。
-- 同名无法区分、编号冲突或疑似只排序一列时，暂停同步并提示核对。删除项目仍需单独勾选。
-- 启动页和侧栏显示版本。设置中的「更新管理」支持检查更新、下载新版和检查本地更新包。
+## 如何使用
 
-升级前请备份台账，关闭 Excel 和既白。安装版请运行安装包，免安装版请解压到新的程序文件夹。再次打开原台账即可。
+1. 下载免安装包，解压到可写入的文件夹，运行「既白.exe」。
+2. 新建台账时可选择保存位置，默认在程序旁创建同名文件夹。操作方法见包内「使用说明.html」。
+3. 更新前请关闭 Excel 和既白，备份整个台账文件夹。请保留原来的程序目录，里面可能存有台账。
+
+从 1.4.0 起只提供 ZIP。使用 1.3.1 时请通过本页手动下载。跨版本迁移尚未完整验证，请将新版解压到新目录，用台账副本核对数据。
